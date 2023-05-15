@@ -50,24 +50,23 @@
 
 * As a logged in _or_ logged out user, I want to be able to view a selection of the closest golfing locations to me.
   * When I'm on the `/locations` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+    * I can curate a list to show locations near me by proximity.
+      * I can also curate the list by star rating
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+* As a logged in _or_ logged out user, I want to be able to view a specific location and its associated reviews/stars.
+  * When I'm on the `/locations/:id` page:
+    * I can view the content of the location, as well as the associated reviews/stars.
 
-### Updating FauxTweets
+### Updating locations
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+* As a logged in user, I want to be able to edit my discovered locations by clicking an Edit button associated with the location anywhere that location appears.
+  * When I'm on the `/locations`, `/locations/:id`, or `/users/:id/locations` pages:
+    * I can click "Edit" to make permanent changes to locations I have posted.
+      * So that I can fix any errors I make in my locations.
 
-### Deleting FauxTweets
+### Deleting Locations
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete my locations by clicking a Delete button associated with the location anywhere that location appears.
+  * When I'm on the `/locations`, `/locations/:id`, or `/users/:id/locations` pages:
+    * I can click "Delete" to permanently delete a location I have posted (and associated events/reviews).
+ 
