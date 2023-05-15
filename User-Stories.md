@@ -69,4 +69,36 @@
 * As a logged in user, I want to be able to delete my locations by clicking a Delete button associated with the location anywhere that location appears.
   * When I'm on the `/locations`, `/locations/:id`, or `/users/:id/locations` pages:
     * I can click "Delete" to permanently delete a location I have posted (and associated events/reviews).
+
+## Events
+
+### Create events
+
+* As a logged in user, I want to be able to post new events.
+  * When I'm on the `/events/new` page:
+    * I can create new disc golfing events that people can show interest in and rsvp to.
+
+### Viewing events
+
+* As a logged in _or_ logged out user, I want to be able to view a selection of the closest golfing events to me.
+  * When I'm on the `/events` page:
+    * I can curate a list to show events near me by proximity.
+      * I can also curate the list by date.
+
+* As a logged in _or_ logged out user, I want to be able to view a specific event and its associated information.
+  * When I'm on the `/events/:id` page:
+    * I can view the content of the event, as well as the number of associated users rsvp'd or interested in going.
+
+### Updating Events
+
+* As a logged in user, I want to be able to edit my events by clicking an Edit button associated with the event anywhere that event appears.
+  * When I'm on the `/events`, `/events/:id`, or `/users/:id/events` pages:
+    * I can click "Edit" to make permanent changes to events I have posted.
+      * So that I can fix any errors I make in my events.
+
+### Deleting Locations
+
+* As a logged in user, I want to be able to delete my events by clicking a Delete button associated with the event anywhere thatevent appears.
+  * When I'm on the `/events`, `/events/:id`, or `/users/:id/events` pages:
+    * I can click "Delete" to permanently delete an event I have posted (and associated rsvp's and interest).
  
