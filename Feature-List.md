@@ -25,3 +25,5 @@
 ## 5. Likes
   Logged in users can like posts and comments
   Logged in users can remove their likes
+
+## 6. Hosting with AWS
