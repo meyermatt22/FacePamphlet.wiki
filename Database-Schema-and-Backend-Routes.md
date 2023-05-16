@@ -1,4 +1,4 @@
-![](https://i.imgur.com/HwHpa3T.jpg)
+![image](https://github.com/meyermatt22/Capstone-AA/assets/115898812/71042320-0b58-4a19-9e2b-5ecaec72a855)
 
 
 # Backend Routes
