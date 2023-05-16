@@ -1,28 +1,27 @@
 # MVP Feature List
- ## DISCovered, a social media app, is a website for users to share disc golfing locations/events, see other users disc golfing events, and interact with the community by posting reviews.
+ ## FacePamphlet, a social media app, is a website for users to share personal information with others.
 
 ## 1. New account creation, log in, log out, and guest/demo login
   Users can sign up, log in, and log out.
   Users can use a demo login to try the site.
-  Users can't use certain features without logging in (like creating locations and events).
+  Users can't use features without logging in.
   Logged in users are directed to their home page where their upcoming and past events are shown.
   
-## 2. Locations
-  Logged in users can create locations and fill them with details about the location.
-  Logged in users can submit reviews for locations.
-  All users can view locations and their details.
+## 2. Profiles
+  Logged in users can create profiles and fill them with details about themselves.
+  Logged in users can post content on other peoples profiles (if they are friends).
+  Logged in users can search for other users' profiles and send friend requests.
 
 ## 3. Events
   Logged in users can create events and fill them with details.
-  Logged in users can submit reviews for past events.
-  Logged in users can show interest/rsvp for events
-  All users can view events and their details.
+  Logged in users can comment on events.
+  Logged in users can show rsvp for future events.
 
-## 4. Reviews
-  Logged in users can submit reviews of locations and past events.
-  Logged in users can edit and delete their own reviews.
-  All users can view other users' reviews posts.
+## 4. Comments
+  Logged in users can comment on other peoples' posts, events, and profile pages(if they are friends).
+  Logged in users can edit and delete their own comments.
+  Logged in users can view other users' comments.
 
-## 5. Search
- anyone can query locations by proximity and rating
- anyone can query for events by proximity and date
+## 5. Likes
+  Logged in users can like posts and comments
+  Logged in users can remove their likes
