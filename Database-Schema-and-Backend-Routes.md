@@ -21,19 +21,17 @@ POST /api/auth/login
 DELETE /api/auth/
   Logs out a user
 
-## Locations
-GET /api/locations/
-  Returns the information for all locations
-POST /api/locations/
-  Creates a new location
-GET /api/locations/:id
-  Returns the information for one location
-PUT /api/locations/:id/edit
-  edits the information for on location
-POST /api/locations/:id/reviews/
-  Creates a new review for a specific location
-DELETE /api/locations/:id/delete
-  Deletes a location
+## Posts
+GET /api/posts/
+  Returns the information for all posts
+POST /api/posts/
+  Creates a new post
+GET /api/posts/:id
+  Returns the information for one post
+PUT /api/posts/:id/edit
+  edits the information for on post
+DELETE /api/posts/:id/delete
+  Deletes a post
 
 ## Events
 GET /api/events/
