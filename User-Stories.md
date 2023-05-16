@@ -117,7 +117,7 @@
   * When I'm on the /events/:id or events/current page:
    * I can click "Edit" to make permanent changes to events I have posted.
 
-### Deleting Locations
+### Deleting Events
 * As a logged in user, I want to be able to delete my events by clicking a Delete button associated with the event anywhere that event appears.
   * When I'm on the /events, /events/:id or /events/current pages:
    * I can click "Delete" to permanently delete an event I have posted (and associated rsvp's)
