@@ -9,8 +9,8 @@
   
 ## 2. Profiles
   Logged in users can create profiles and fill them with details about themselves.
-  Logged in users can post content on other peoples profiles (if they are friends).
-  Logged in users can search for other users' profiles and send friend requests.
+  Logged in users can edit their profiles.
+  Logged in users can search for other users' profiles.
 
 ## 3. Events
   Logged in users can create events and fill them with details.
@@ -18,12 +18,12 @@
   Logged in users can show rsvp for future events.
 
 ## 4. Comments
-  Logged in users can comment on other peoples' posts, events, and profile pages(if they are friends).
+  Logged in users can comment on other peoples' posts.
   Logged in users can edit and delete their own comments.
   Logged in users can view other users' comments.
 
 ## 5. Likes
-  Logged in users can like posts and comments
-  Logged in users can remove their likes
+  Logged in users can like and dislike posts.
+  Logged in users can remove their likes/dislikes.
 
 ## 6. Hosting with AWS
